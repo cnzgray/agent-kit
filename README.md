@@ -1,6 +1,8 @@
 # agent-kit
 
-Standalone skills for AI coding assistants. Once authorized, each skill works toward a verifiable result, corrects safe execution errors and reports any remaining blocker. This is a workflow default, not a client runtime setting.
+[Standalone Git skills](skills/git/) and [extensions for Matt Pocock's skills](skills/mattpocock-ext/) for AI coding assistants. Once authorized, each skill works toward a verifiable result, corrects safe execution errors and reports any remaining blocker. This is a workflow default, not a client runtime setting.
+
+[review-gate](skills/mattpocock-ext/review-gate/) manages review rounds and prioritizes findings. It requires Matt Pocock's `code-review` skill, available separately from [mattpocock/skills](https://github.com/mattpocock/skills).
 
 ## Installation
 
@@ -16,8 +18,8 @@ Install from GitHub with the [Skills CLI](https://www.skills.sh/docs/cli):
 npx skills add cnzgray/agent-kit
 ```
 
-To install just one skill, append `--skill git-commit`, `--skill git-sync-branch`, or `--skill git-finish-branch`.
+To install just one skill, append `--skill git-commit`, `--skill git-sync-branch`, `--skill git-finish-branch`, or `--skill review-gate`.
 
 ### Manual installation
 
-Copy the directories you need from [skills/](skills/) into `~/.agents/skills/`. Check the source of any existing skill before replacing it. Each directory contains a `SKILL.md` with usage instructions.
+Copy the directory containing `SKILL.md`, not its category, into `~/.agents/skills/`. For example, copy `skills/mattpocock-ext/review-gate/` to `~/.agents/skills/review-gate/`. Check the source of any existing skill before replacing it.
